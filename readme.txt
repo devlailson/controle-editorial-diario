@@ -2,9 +2,9 @@
 Contributors: lailsonoliveira
 Tags: editorial, publishing, posts, reports, newsroom
 Requires at least: 6.0
-Tested up to: 6.8
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,9 @@ No. All report data stays in your WordPress installation.
 
 == Changelog ==
 
+= 1.2.1 =
+* Updated compatibility information for WordPress 7.1.
+
 = 1.2.0 =
 * Added persistent individual editorial goals for each author.
 * Applied each author's saved goal to the report and CSV export.
@@ -82,6 +85,9 @@ No. All report data stays in your WordPress installation.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.2.1 =
+Compatibility update for WordPress 7.1. No action required.
 
 = 1.2.0 =
 Author goals are now saved individually. Review the new author-goal panel after updating.

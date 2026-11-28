@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Daily Editorial Tracker 1.2.0\n"
+"Project-Id-Version: Daily Editorial Tracker 1.2.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/daily-editorial-tracker\n"
 "POT-Creation-Date: 2026-09-08 00:00+0000\n"
 "PO-Revision-Date: 2026-09-08 00:00+0000\n"

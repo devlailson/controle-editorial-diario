@@ -3,10 +3,10 @@
  * Plugin Name: Daily Editorial Tracker
  * Plugin URI: https://github.com/devlailson/daily-editorial-tracker
  * Description: Track daily editorial activity by author, date range, post status, goals, and CSV reports.
- * Version: 1.2.0
+ * Version: 1.2.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
- * Tested up to: 6.8
+ * Tested up to: 7.1
  * Author: Lailson Oliveira
  * Author URI: https://lailson.dev
  * License: GPLv2 or later
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('DAILY_EDITORIAL_TRACKER_VERSION', '1.2.0');
+define('DAILY_EDITORIAL_TRACKER_VERSION', '1.2.1');
 define('DAILY_EDITORIAL_TRACKER_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('DAILY_EDITORIAL_TRACKER_GOAL_META_KEY', '_daily_editorial_tracker_goal');
 
